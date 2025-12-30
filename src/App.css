@@ -1,0 +1,12 @@
+
+.app p{
+  color:rgb(222, 116, 238);
+  font-size: 25px;
+  background-color: rgb(214, 238, 183);
+  display: flex;
+  border-radius: 10px;
+  text-align: center;
+  padding-left: 650px;
+  box-shadow: rgb(230, 23, 23);
+  
+}
